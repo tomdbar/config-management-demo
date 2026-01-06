@@ -1,0 +1,7 @@
+defaults:
+  - model: mlp
+  - _self_
+
+seed: 42
+
+

@@ -1,0 +1,10 @@
+defaults:
+  - model: mlp
+  - _self_
+
+model:
+  activation: gelu
+
+seed: 42
+
+
